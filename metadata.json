@@ -1,0 +1,6 @@
+{
+  "name": "Estúdio Arara 3D",
+  "description": "Importe seu modelo GLB de arara, crie esqueleto automático, anime voo, planeio e mergulho em 3D e exporte um GLB animado pronto para jogos web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
